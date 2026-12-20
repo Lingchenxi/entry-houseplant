@@ -8,7 +8,7 @@
 // The final clause reframes everything before it.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "I have survived three apartments, two cats, and your 'watering schedule' \u2014 at this point I am not a plant, I am a hostage with leaves.";
+  "You water me with leftover coffee and call it care \u2014 I'm not dying, I'm resigning in slow motion.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // Revision pass: strongest candidate kept, wording tightened.
@@ -18,3 +18,5 @@ writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
 // Second revision 2026-12-20: one-line output rechecked, ready for formal submission.
 // Third revision 2026-12-20 morning: hostage with leaves kept as punchline.
 // Fourth revision: final wording confirmed, no change to the line itself.
+// Rewrite 2026-12-20 14:21 PST after round 1 rank 3758/3932: sixteen candidates, coffee-resignation line chosen.
+// Second revision same session: length and one-line output rechecked.
